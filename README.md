@@ -61,15 +61,6 @@ Open to roles in **DevOps, Site Reliability Engineering, Cloud Operations, Syste
 
 ---
 
-### GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=izzudinalqassam&show_icons=true&theme=radical&border_radius=15" height="150" alt="GitHub stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=izzudinalqassam&layout=compact&theme=radical&border_radius=15" height="150" alt="Top languages"/>
-</p>
-
----
-
 ### Connect
 
 <p align="center">
